@@ -21,10 +21,10 @@
         "drupal/bootstrap_layout_builder": "^2.2",
         "drupal/bootstrap_styles": "^1.2",
         "drupal/classy": "^2.0",
-        "drupal/core-composer-scaffold": "11.4.14",
-        "drupal/core-project-message": "11.4.14",
-        "drupal/core-recommended": "11.4.14",
-        "drupal/core-vendor-hardening": "11.4.14",
+        "drupal/core-composer-scaffold": "11.4.15",
+        "drupal/core-project-message": "11.4.15",
+        "drupal/core-recommended": "11.4.15",
+        "drupal/core-vendor-hardening": "11.4.15",
         "drupal/ctools": "^4.1",
         "drupal/devel": "^5.3",
         "drupal/easy_breadcrumb": "^2.0",
@@ -45,7 +45,8 @@
         "drupal/workbench": "^1.5",
         "drupal/workbench_access": "^2.0",
         "drush/drush": "^13",
-        "kint-php/kint": "^3.3"
+        "kint-php/kint": "^3.3",
+        "masterminds/html5": "2.15.1 as 2.12.0"
     },
     "conflict": {
         "drupal/drupal": "*"
